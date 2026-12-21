@@ -80605,7 +80605,7 @@ window.createGroundMistVFX = function createVFX(options = {}) {
     const webGeo=new THREE.CylinderGeometry(.018,.035,1,5,1,true);
     const webMat=new THREE.MeshBasicMaterial({color:0xbcecff,transparent:true,opacity:.78,depthWrite:false});
     const webs=new THREE.InstancedMesh(webGeo,webMat,maxWebs);webs.frustumCulled=false;webs.renderOrder=4;scene.add(webs);
-    const eggGeo=new THREE.SphereGeometry(.19,8,6); const eggMat=new THREE.MeshStandardMaterial({color:0xc3edff,emissive:0x28536c,roughness:.48,metalness:.08});
+    const eggGeo=new THREE.SphereGeometry(.24,12,10); const eggMat=new THREE.MeshStandardMaterial({color:0xc3edff,emissive:0x28536c,roughness:.48,metalness:.08});
     const eggs=new THREE.InstancedMesh(eggGeo,eggMat,maxEggs);eggs.frustumCulled=false;eggs.renderOrder=3;scene.add(eggs);
     const particleGeo=new THREE.IcosahedronGeometry(.055,0);const particleMat=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,depthWrite:false});
     const particles=new THREE.InstancedMesh(particleGeo,particleMat,maxParticles);particles.frustumCulled=false;particles.renderOrder=5;scene.add(particles);
@@ -80621,7 +80621,7 @@ window.createGroundMistVFX = function createVFX(options = {}) {
     function burst(pos,color='#a9f2ff',count=18){if(disposed)return;const c=new THREE.Color(color);for(let n=0;n<count;n++){const i=particleCursor++%maxParticles;particleData[i]={p:pos.clone(),v:new THREE.Vector3((Math.random()-.5)*2.8,Math.random()*2.4+.2,(Math.random()-.5)*2.8),t:.42+Math.random()*.48,life:.9+Math.random()*.5,c:c.clone()};}}
     function addGas(pos,radius=1.25,duration=4,color='#55f51c',puffs=6){if(disposed)return -1;let i=gasData.findIndex(x=>!x);if(i<0){i=gasData.findIndex(x=>x.t<.5);if(i<0)i=0;}gasData[i]={p:pos.clone(),r:radius,t:duration,life:duration,phase:Math.random()*6.28,c:new THREE.Color(color),puffs:Math.max(3,Math.min(gasPuffs,Math.floor(puffs)||6))};return i;}
     function update(dt){if(disposed)return;dt=Math.max(0,Math.min(.05,Number.isFinite(dt)?dt:0));
-      for(let i=0;i<maxEggs;i++){const e=eggData[i];if(!e){hide(eggs,i);continue;}e.t-=dt;if(e.t<=0){eggData[i]=null;hide(eggs,i);if(e.fn)e.fn(e.p.clone());continue;}const pulse=1+.08*Math.sin((e.duration-e.t)*7+e.phase);dummy.position.set(e.p.x,e.p.y+.05*Math.sin((e.duration-e.t)*4+e.phase),e.p.z);dummy.quaternion.setFromEuler(new THREE.Euler(0,e.phase+(e.duration-e.t)*.5,.18));dummy.scale.set(.85*pulse,1.35*pulse,.85*pulse);dummy.updateMatrix();eggs.setMatrixAt(i,dummy.matrix);}
+      for(let i=0;i<maxEggs;i++){const e=eggData[i];if(!e){hide(eggs,i);continue;}e.t-=dt;if(e.t<=0){eggData[i]=null;hide(eggs,i);if(e.fn)e.fn(e.p.clone());continue;}const pulse=1+.08*Math.sin((e.duration-e.t)*7+e.phase);dummy.position.set(e.p.x,e.p.y+.05*Math.sin((e.duration-e.t)*4+e.phase),e.p.z);dummy.quaternion.setFromEuler(new THREE.Euler(0,e.phase+(e.duration-e.t)*.5,.18));dummy.scale.setScalar(1.15*pulse);dummy.updateMatrix();eggs.setMatrixAt(i,dummy.matrix);}
       eggs.instanceMatrix.needsUpdate=true;
 	      for(let f=0;f<maxGas;f++){const cloud=gasData[f];for(let j=0;j<gasPuffs;j++){const idx=f*gasPuffs+j;if(!cloud||j>=cloud.puffs){hide(gasMesh,idx);continue;}cloud.t-=j===0?dt:0;if(cloud.t<=0){gasData[f]=null;for(let k=0;k<gasPuffs;k++)hide(gasMesh,f*gasPuffs+k);break;}const age=cloud.life-cloud.t,fade=Math.max(0,Math.min(1,age/.12,cloud.t/.5)),ang=cloud.phase+j*Math.PI*2/cloud.puffs+age*.22,rad=j===0?0:cloud.r*(.24+.27*(.5+.5*Math.sin(age*1.5+j*1.7)));dummy.position.set(cloud.p.x+Math.cos(ang)*rad,cloud.p.y+.58+age*(.07+(j%3)*.025)+.04*Math.sin(age*2+j),cloud.p.z+Math.sin(ang)*rad);dummy.quaternion.identity();const sz=cloud.r*(.48+.12*Math.sin(age*1.4+j))*fade;dummy.scale.set(sz,sz*.82,sz);dummy.updateMatrix();gasMesh.setMatrixAt(idx,dummy.matrix);gasMesh.setColorAt(idx,cloud.c.clone().multiplyScalar(.72+.28*fade));}}
       gasMesh.instanceMatrix.needsUpdate=true;if(gasMesh.instanceColor)gasMesh.instanceColor.needsUpdate=true;
@@ -93784,4 +93784,3 @@ window.createSmokePuffVFX = function createVFX(options = {}) {
   return createEffect(preset, { ...defaultOptions, ...options });
 };
 })();
-
