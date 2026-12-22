@@ -25,7 +25,7 @@ button:disabled{opacity:.45}
 #adminb{font-size:.78rem!important;min-width:auto!important;padding:.4em .8em!important;opacity:.7;border-color:#58446f;color:#d8c8ff}#adminWaveRow{gap:.3em;align-items:center;flex-wrap:wrap;padding:.2em 0;font-size:.8em;color:#d8c8ff}#adminWaveRow input{width:3.6em;box-sizing:border-box;background:#101827;color:#fff;border:1px solid #75639a;border-radius:.35em;padding:.35em;font:inherit}#adminWaveRow button{padding:.35em .5em;background:#49346d;border-color:#8c6bc0;font-size:.9em}#adminState{display:none;position:fixed;right:12px;top:12px;z-index:9;background:#312052eF;border:1px solid #b794f4;color:#f3e8ff;padding:.4em .7em;border-radius:.55em;font-weight:800;font-size:13px;pointer-events:none}body.admin #adminState{display:block}
 #menu button{font-size:1.1rem;padding:.7em 1.8em;text-align:center;min-width:200px}
 .m1{font-size:clamp(1.6rem,5vw,2.8rem);font-weight:800}.m2{opacity:.75;margin-bottom:10px}
-#menuHome{display:flex;flex-direction:column;align-items:center;gap:14px;z-index:2}#difficultyPanel{display:none;flex-direction:column;align-items:center;gap:14px;max-height:92vh;overflow-y:auto;width:min(92vw,520px);padding:22px;box-sizing:border-box;background:#101827eF;border:1px solid #64749a;border-radius:18px;box-shadow:0 12px 36px #0009;z-index:2}#difficultyPanel h2{margin:0;font-size:clamp(1.35rem,4vw,2rem)}#difficultyPanel p{margin:0;opacity:.8;font-size:.9rem}#difficultyChoices,#modeChoices{display:grid;grid-template-columns:1fr;gap:8px;width:100%}#difficultyChoices button,#modeChoices button{width:100%;min-width:0;text-align:left;font-size:.94rem;padding:12px 14px}#difficultyChoices button.selected,#modeChoices button.selected{border-color:#6ee7b7;background:#164c46;box-shadow:0 0 0 2px #6ee7b755}#difficultyChoices small,#modeChoices small{display:block;opacity:.78;margin-top:4px;font-size:.78em}#difficultyActions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}#difficultyActions button{min-width:130px}#difficultyStart{background:#166534;border-color:#22c55e;font-weight:800}
+#menuHome{display:flex;flex-direction:column;align-items:center;gap:14px;z-index:2}#difficultyPanel{display:none;flex-direction:column;align-items:center;gap:14px;max-height:92vh;overflow-y:auto;width:min(92vw,520px);padding:22px;box-sizing:border-box;background:#101827eF;border:1px solid #64749a;border-radius:18px;box-shadow:0 12px 36px #0009;z-index:2}#difficultyPanel h2{margin:0;font-size:clamp(1.35rem,4vw,2rem)}#difficultyPanel p{margin:0;opacity:.8;font-size:.9rem}#difficultyChoices,#modeChoices{display:grid;grid-template-columns:1fr;gap:8px;width:100%}#difficultyChoices button,#modeChoices button{width:100%;min-width:0;text-align:left;font-size:.94rem;padding:12px 14px}#difficultyChoices button.selected,#modeChoices button.selected{border-color:#6ee7b7;background:#164c46;box-shadow:0 0 0 2px #6ee7b755}#difficultyChoices small,#modeChoices small{display:block;opacity:.78;margin-top:4px;font-size:.78em}#difficultyActions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}#difficultyActions button{min-width:130px}#difficultyStart{background:#166534;border-color:#22c55e;font-weight:800}#leaderboardPanel{display:none;flex-direction:column;align-items:center;gap:12px;width:min(92vw,520px);max-height:92vh;overflow-y:auto;padding:22px;box-sizing:border-box;background:#101827ef;border:1px solid #64749a;border-radius:18px;box-shadow:0 12px 36px #0009;z-index:2}#leaderboardPanel h2{margin:0;font-size:clamp(1.35rem,4vw,2rem)}#leaderboardStatus{font-size:.86rem;opacity:.82;min-height:1.3em}#leaderboardList{width:100%;box-sizing:border-box;margin:0;padding-left:2.4em;text-align:left;line-height:1.7}#leaderboardList li{padding:4px 8px;border-bottom:1px solid #34415f}#leaderboardList li span{display:inline-block;max-width:70%;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}#leaderboardList li b{float:right;color:#6ee7b7}#leaderboardActions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}#leaderboardActions button{min-width:120px}
 #how{display:none;max-width:440px;font-size:.9rem;line-height:1.6;opacity:.85}
 #cards{display:none;border:1px solid #51658f;border-radius:.7em;padding:.6em;background:#111827;box-shadow:0 4px 14px #0005}.cardTitle{font-weight:800;color:#fbbf24;margin-bottom:.35em}.cardDesc{font-size:.82em;opacity:.85;margin-bottom:.45em}.cardChoices{display:flex;flex-direction:column;gap:.35em}.cardChoices button{text-align:left;font-size:.82em}
 #hamb{position:absolute;right:.9em;top:.7em;z-index:6;width:2.7em;height:2.7em;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3em;border-radius:.7em;text-align:center}
@@ -69,9 +69,9 @@ button:disabled{opacity:.45}
 </div></div></div>
 <div id="load">불러오는 중…</div>
 <div id="menu"><div id="menuHome"><div class="m1">외계인 타워디펜스</div><div class="m2">외계인의 침공을 막고 기지를 지키세요</div>
-<button id="startb">게임 시작</button><button id="newb" style="display:none">새 게임</button><button id="howb">조작법</button><button id="adminb" type="button">관리자 테스트 모드</button>
+<button id="startb">게임 시작</button><button id="newb" style="display:none">새 게임</button><button id="leaderboardb" type="button">무한 웨이브 랭킹</button><button id="howb">조작법</button><button id="adminb" type="button">관리자 테스트 모드</button>
 <div id="how">오른쪽 설치창에서 타워를 고른 뒤 빈 칸 또는 적 경로 위쪽 중앙의 솟은 플랫폼을 누르고 ‘설치 확정’을 누르세요. 설치된 타워를 누르면 업그레이드, 공격 우선순위, 삭제를 할 수 있습니다. ‘웨이브 시작’으로 외계인을 불러오고, 길 끝까지 가면 목숨이 줄어듭니다. 2배속과 자동 웨이브는 설치창 아래 버튼으로 켜고 끌 수 있습니다.</div></div>
-<div id="difficultyPanel"><h2>게임 모드</h2><div id="modeChoices"><button data-mode="standard">30 웨이브 챌린지<small>30웨이브를 막으면 승리</small></button><button data-mode="endless">무한 웨이브<small>일반 보스가 무작위로 등장하고, 25웨이브마다 최종 보스</small></button></div><h2>난이도 선택</h2><p>원하는 플레이 난이도를 골라 시작하세요.</p><div id="difficultyChoices"><button data-difficulty="easy">쉬움<small>시작 코인 300 · 기지 체력 25 · 외계인 체력 80%</small></button><button data-difficulty="normal">보통<small>시작 코인 220 · 기지 체력 20 · 기본 적 체력</small></button><button data-difficulty="hard">어려움<small>시작 코인 160 · 기지 체력 15 · 외계인 체력 125%</small></button></div><div id="difficultyActions"><button id="difficultyBack">뒤로</button><button id="difficultyStart">시작</button></div></div></div>
+<div id="difficultyPanel"><h2>게임 모드</h2><div id="modeChoices"><button data-mode="standard">30 웨이브 챌린지<small>30웨이브를 막으면 승리</small></button><button data-mode="endless">무한 웨이브<small>일반 보스가 무작위로 등장하고, 25웨이브마다 최종 보스</small></button></div><h2>난이도 선택</h2><p>원하는 플레이 난이도를 골라 시작하세요.</p><div id="difficultyChoices"><button data-difficulty="easy">쉬움<small>시작 코인 300 · 기지 체력 25 · 외계인 체력 80%</small></button><button data-difficulty="normal">보통<small>시작 코인 220 · 기지 체력 20 · 기본 적 체력</small></button><button data-difficulty="hard">어려움<small>시작 코인 160 · 기지 체력 15 · 외계인 체력 125%</small></button></div><div id="difficultyActions"><button id="difficultyBack">뒤로</button><button id="difficultyStart">시작</button></div><div id="leaderboardPanel"><h2>무한 웨이브 랭킹</h2><div id="leaderboardStatus">기록을 불러오려면 새로고침을 눌러줘.</div><ol id="leaderboardList"></ol><div id="leaderboardActions"><button id="leaderboardRefresh" type="button">새로고침</button><button id="leaderboardClose" type="button">닫기</button></div></div></div>
 <script src="https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/build/three.min.js" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/js/loaders/GLTFLoader.js" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/js/utils/SkeletonUtils.js" crossorigin="anonymous"></script>
@@ -1032,7 +1032,7 @@ function isCombat(t){return !t.def.farm&&!t.def.buff&&!t.def.car&&!!t.def.dmg;}
 function availableCards(t){return CARD_POOL.filter(c=>{const count=t.cards.filter(n=>{const old=CARD_POOL.find(x=>x.n===n);return old&&old.kind===c.kind;}).length;const limit=c.kind==="common"?3:2;return c.ok(t)&&!t.cards.includes(c.n)&&count<limit;});}
 function drawCard(i){const t=G.selT;if(!t||!t.cardReady)return;const c=t.cardOptions[i];if(!c||!c.ok(t)||t.cards.includes(c.n))return;c.f(t);t.cards.push(c.n);t.cardReady=false;tx.textContent="카드 획득: "+c.n+" — "+c.d;hud();}
 pr.onclick=()=>{const t=G.selT;if(!t)return;t.pri=PRK[(PRK.indexOf(t.pri)+1)%PRK.length];refresh();};
-function finish(win){stopSfx();G.over=true;G.running=false;go.disabled=true;mt.innerHTML=(win?"🎉 승리!":"💀 게임 오버")+'<div style="font-size:.55em;font-weight:500;margin-top:.5em;line-height:1.7">'+(win?MAXWAVE+"라운드를 모두 막아냈습니다!":G.mode==="endless"?"무한 모드 · "+G.wave+"웨이브까지 도달":"웨이브 "+G.wave+" / "+MAXWAVE+" 에서 쓰러졌습니다")+"</div>";msg.style.display="flex";hud();}
+function finish(win){stopSfx();G.over=true;G.running=false;go.disabled=true;if(!adminMode&&G.mode==="endless"){if(window.TDLeaderboard)window.TDLeaderboard.submit(G.wave);else window.__tdPendingWave=G.wave;}else if(adminMode&&G.mode==="endless"&&window.TDLeaderboard)window.TDLeaderboard.setStatus("관리자 모드 기록은 랭킹에 저장하지 않았어요.");mt.innerHTML=(win?"🎉 승리!":"💀 게임 오버")+'<div style="font-size:.55em;font-weight:500;margin-top:.5em;line-height:1.7">'+(win?MAXWAVE+"라운드를 모두 막아냈습니다!":G.mode==="endless"?"무한 모드 · "+G.wave+"웨이브까지 도달":"웨이브 "+G.wave+" / "+MAXWAVE+" 에서 쓰러졌습니다")+"</div>";msg.style.display="flex";hud();}
 function startWave(){if(G.running||G.over||menuOn||(G.mode!=="endless"&&G.wave>=MAXWAVE))return;G.wave++;const finalWave=G.mode==="endless"?G.wave%25===0:G.wave===MAXWAVE;G.currentWaveBoss=G.mode==="endless"?!finalWave&&G.wave>=5&&Math.random()<.28:!finalWave&&G.wave%5===0;G.spawnLeft=finalWave?1:6+G.wave*2;G.spawnT=0;G.running=true;go.disabled=true;hud();}
 
 const adminWaveRow=document.getElementById("adminWaveRow"),adminWaveInput=document.getElementById("adminWaveInput"),adminWaveGo=document.getElementById("adminWaveGo");
@@ -1190,6 +1190,43 @@ new THREE.GLTFLoader().load(CHARACTER_URL,gl=>{
  if(startLoading)finishStart();else{load.style.display="none";if(menuOn)showMenu();}beginLoop();
 },undefined,(err)=>{document.getElementById("dbg").textContent="캐릭터 로딩 오류: "+(err&&err.message||err);if(startLoading)finishStart();else{load.style.display="none";if(menuOn)showMenu();}beginLoop();});
 })();
+</script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import { getAuth, onAuthStateChanged, signInAnonymously } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import { getFirestore, collection, query, orderBy, limit, getDocs, doc, getDoc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+const firebaseConfig={apiKey:"AIzaSyDoV1XJ_MMXBp0Ip8Si-Tj7Ole9n8qx7Os",authDomain:"alien-td-26c5c.firebaseapp.com",projectId:"alien-td-26c5c",storageBucket:"alien-td-26c5c.firebasestorage.app",messagingSenderId:"255328602581",appId:"1:255328602581:web:132b28264df03175a8155c",measurementId:"G-F4CXN5TMW4"};
+const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);
+const panel=document.getElementById("leaderboardPanel"),list=document.getElementById("leaderboardList"),status=document.getElementById("leaderboardStatus");
+const setStatus=text=>{status.textContent=text;};
+let stopAuth=()=>{};
+const userReady=new Promise((resolve,reject)=>{stopAuth=onAuthStateChanged(auth,user=>{stopAuth();if(user)resolve(user);else signInAnonymously(auth).then(result=>resolve(result.user)).catch(reject);},reject);});
+userReady.catch(()=>{});
+function safeNickname(value){let out="";for(const ch of String(value||"").trim()){if(new TextEncoder().encode(out+ch).length>12)break;out+=ch;}return out;}
+async function refreshLeaderboard(){
+  list.replaceChildren();setStatus("랭킹 불러오는 중…");
+  try{const snap=await getDocs(query(collection(db,"leaderboard"),orderBy("wave","desc"),limit(50)));
+    if(snap.empty){setStatus("아직 등록된 기록이 없어요.");return;}
+    snap.docs.forEach((item,index)=>{const d=item.data(),row=document.createElement("li"),name=document.createElement("span"),score=document.createElement("b");name.textContent=typeof d.nickname==="string"?d.nickname:"플레이어";score.textContent=(Number.isInteger(d.wave)?d.wave:0)+" 웨이브";row.append(name,score);list.appendChild(row);});
+    setStatus("상위 "+snap.size+"명 · 무한 모드 기록");
+  }catch(error){console.warn("랭킹 불러오기 실패",error);setStatus("랭킹을 불러오지 못했어요. Firebase 로그인 도메인 설정을 확인해 주세요.");}
+}
+async function submitScore(wave){
+  const score=Number(wave);if(!Number.isInteger(score)||score<1)return;
+  setStatus("기록 확인 중…");
+  try{const user=await userReady,ref=doc(db,"leaderboard",user.uid),old=await getDoc(ref);let nickname;
+    if(old.exists()){const previous=old.data();if(score<=Number(previous.wave||0)){setStatus("최고 기록이 이미 랭킹에 저장돼 있어요.");return;}nickname=previous.nickname;}
+    else{let input="";try{input=localStorage.getItem("td_lb_nickname")||"";}catch(e){}nickname=safeNickname(input);if(!nickname){const entered=prompt("랭킹에 표시할 닉네임을 적어줘 (최대 12바이트).","Player"+user.uid.slice(0,6));nickname=safeNickname(entered)||("Player"+user.uid.slice(0,6));try{localStorage.setItem("td_lb_nickname",nickname);}catch(e){}}}
+    await setDoc(ref,{nickname,wave:score,updatedAt:serverTimestamp()});setStatus("무한 모드 최고 기록 "+score+" 웨이브 저장 완료!");
+    if(panel.style.display==="flex")await refreshLeaderboard();
+  }catch(error){console.warn("점수 저장 실패",error);setStatus("기록 저장 실패: "+(error.code||"연결 오류"));}
+}
+window.TDLeaderboard={submit:submitScore,refresh:refreshLeaderboard,setStatus};
+document.getElementById("leaderboardb").addEventListener("click",async()=>{document.getElementById("menuHome").style.display="none";document.getElementById("difficultyPanel").style.display="none";panel.style.display="flex";await refreshLeaderboard();});
+document.getElementById("leaderboardRefresh").addEventListener("click",refreshLeaderboard);
+document.getElementById("leaderboardClose").addEventListener("click",()=>{panel.style.display="none";document.getElementById("menuHome").style.display="flex";});
+if(Number.isInteger(window.__tdPendingWave)){const pending=window.__tdPendingWave;delete window.__tdPendingWave;submitScore(pending);}
 </script>
 </body>
 </html>
